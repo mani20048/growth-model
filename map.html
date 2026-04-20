@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cdf088c40bd413068858649080320f92 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="
+position: fixed; 
+bottom: 50px; left: 50px; width: 150px; height: 90px; 
+background-color: white; z-index:9999; font-size:14px;
+border:2px solid grey; padding: 10px;">
+<b>Growth Legend</b><br>
+<span style="color:red;">●</span> High Growth<br>
+<span style="color:green;">●</span> Low Growth
+</div>
+    
+            <div class="folium-map" id="map_cdf088c40bd413068858649080320f92" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cdf088c40bd413068858649080320f92 = L.map(
+                "map_cdf088c40bd413068858649080320f92",
+                {
+                    center: [20.5, 78.9],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4e7c75b43bf96bf512c3a52268d38897 = L.tileLayer(
+                "https://tile.openstreetmap.de/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4e7c75b43bf96bf512c3a52268d38897.addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+            var circle_marker_ca7764dffb22b4f2de26250e158b048b = L.circleMarker(
+                [28.61, 77.23],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_b18b346d623ef51aa4ab4dea92a75e62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4fb235fa9c2ee0a9f5c928c8c5c3dd81 = $(`<div id="html_4fb235fa9c2ee0a9f5c928c8c5c3dd81" style="width: 100.0%; height: 100.0%;">         <b>Delhi</b><br>         Growth Score: 65.6<br>         Demand: 80<br>         Projects: 3         </div>`)[0];
+                popup_b18b346d623ef51aa4ab4dea92a75e62.setContent(html_4fb235fa9c2ee0a9f5c928c8c5c3dd81);
+            
+        
+
+        circle_marker_ca7764dffb22b4f2de26250e158b048b.bindPopup(popup_b18b346d623ef51aa4ab4dea92a75e62)
+        ;
+
+        
+    
+    
+            var circle_marker_8131bb100fa918ad1af99291900aa229 = L.circleMarker(
+                [19.07, 72.87],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_45a5884428332c23f75f1f9f0db551ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b6d4e43a5d4aed4ddfd8fbdd4ed0335 = $(`<div id="html_9b6d4e43a5d4aed4ddfd8fbdd4ed0335" style="width: 100.0%; height: 100.0%;">         <b>Mumbai</b><br>         Growth Score: 92.0<br>         Demand: 90<br>         Projects: 5         </div>`)[0];
+                popup_45a5884428332c23f75f1f9f0db551ff.setContent(html_9b6d4e43a5d4aed4ddfd8fbdd4ed0335);
+            
+        
+
+        circle_marker_8131bb100fa918ad1af99291900aa229.bindPopup(popup_45a5884428332c23f75f1f9f0db551ff)
+        ;
+
+        
+    
+    
+            var circle_marker_6160a0735a687997ef2b3011d04f0383 = L.circleMarker(
+                [12.97, 77.59],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_d23fd9aeaacd22ae016d2720609696e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ed0f1ccba666199321e5019d6174b08 = $(`<div id="html_0ed0f1ccba666199321e5019d6174b08" style="width: 100.0%; height: 100.0%;">         <b>Bangalore</b><br>         Growth Score: 78.5<br>         Demand: 85<br>         Projects: 4         </div>`)[0];
+                popup_d23fd9aeaacd22ae016d2720609696e9.setContent(html_0ed0f1ccba666199321e5019d6174b08);
+            
+        
+
+        circle_marker_6160a0735a687997ef2b3011d04f0383.bindPopup(popup_d23fd9aeaacd22ae016d2720609696e9)
+        ;
+
+        
+    
+    
+            var circle_marker_f0277efa248acf563b928916bd054d6d = L.circleMarker(
+                [13.08, 80.27],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_98c05afbf36900cda38336df2e271cfb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e7280ec08b209d450c9aee804a25724 = $(`<div id="html_0e7280ec08b209d450c9aee804a25724" style="width: 100.0%; height: 100.0%;">         <b>Chennai</b><br>         Growth Score: 63.0<br>         Demand: 75<br>         Projects: 3         </div>`)[0];
+                popup_98c05afbf36900cda38336df2e271cfb.setContent(html_0e7280ec08b209d450c9aee804a25724);
+            
+        
+
+        circle_marker_f0277efa248acf563b928916bd054d6d.bindPopup(popup_98c05afbf36900cda38336df2e271cfb)
+        ;
+
+        
+    
+    
+            var circle_marker_86f6ef24246cfbf1ef448da7d631015d = L.circleMarker(
+                [22.57, 88.36],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_fcb72fd2eaf4df7a8533b7031fb28e00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db8184a22de6c76f2b6751177aecba42 = $(`<div id="html_db8184a22de6c76f2b6751177aecba42" style="width: 100.0%; height: 100.0%;">         <b>Kolkata</b><br>         Growth Score: 48.4<br>         Demand: 65<br>         Projects: 2         </div>`)[0];
+                popup_fcb72fd2eaf4df7a8533b7031fb28e00.setContent(html_db8184a22de6c76f2b6751177aecba42);
+            
+        
+
+        circle_marker_86f6ef24246cfbf1ef448da7d631015d.bindPopup(popup_fcb72fd2eaf4df7a8533b7031fb28e00)
+        ;
+
+        
+    
+    
+            var circle_marker_bc6dd350670748906bad53623c97a6f3 = L.circleMarker(
+                [17.38, 78.48],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_bfedf0a66d8071a00cb8900705d58550 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_441a766cc35ffb5ec69253df7132d0dc = $(`<div id="html_441a766cc35ffb5ec69253df7132d0dc" style="width: 100.0%; height: 100.0%;">         <b>Hyderabad</b><br>         Growth Score: 77.0<br>         Demand: 82<br>         Projects: 4         </div>`)[0];
+                popup_bfedf0a66d8071a00cb8900705d58550.setContent(html_441a766cc35ffb5ec69253df7132d0dc);
+            
+        
+
+        circle_marker_bc6dd350670748906bad53623c97a6f3.bindPopup(popup_bfedf0a66d8071a00cb8900705d58550)
+        ;
+
+        
+    
+    
+            var circle_marker_0c829633fe37665ed3f2dff45bdacf87 = L.circleMarker(
+                [18.52, 73.85],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_bdbe6fed6a81697679766bc5467451b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de6bf5f8e9c637ca0cd6632f02f90595 = $(`<div id="html_de6bf5f8e9c637ca0cd6632f02f90595" style="width: 100.0%; height: 100.0%;">         <b>Pune</b><br>         Growth Score: 80.6<br>         Demand: 88<br>         Projects: 4         </div>`)[0];
+                popup_bdbe6fed6a81697679766bc5467451b7.setContent(html_de6bf5f8e9c637ca0cd6632f02f90595);
+            
+        
+
+        circle_marker_0c829633fe37665ed3f2dff45bdacf87.bindPopup(popup_bdbe6fed6a81697679766bc5467451b7)
+        ;
+
+        
+    
+    
+            var circle_marker_47960f982fed2d953281ac1cb8f0c854 = L.circleMarker(
+                [23.03, 72.58],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_901f298905048b7fade7d74a5e0a1105 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06ce2e6fa0c80fbc14838dab770b7078 = $(`<div id="html_06ce2e6fa0c80fbc14838dab770b7078" style="width: 100.0%; height: 100.0%;">         <b>Ahmedabad</b><br>         Growth Score: 50.7<br>         Demand: 70<br>         Projects: 2         </div>`)[0];
+                popup_901f298905048b7fade7d74a5e0a1105.setContent(html_06ce2e6fa0c80fbc14838dab770b7078);
+            
+        
+
+        circle_marker_47960f982fed2d953281ac1cb8f0c854.bindPopup(popup_901f298905048b7fade7d74a5e0a1105)
+        ;
+
+        
+    
+    
+            var circle_marker_937eec1744ac5df7b04ca673c6baaf6d = L.circleMarker(
+                [26.91, 75.78],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_e979262a843de995141ac26b8c10f435 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5268fac4a337b806ada94e11e77bd606 = $(`<div id="html_5268fac4a337b806ada94e11e77bd606" style="width: 100.0%; height: 100.0%;">         <b>Jaipur</b><br>         Growth Score: 49.3<br>         Demand: 68<br>         Projects: 2         </div>`)[0];
+                popup_e979262a843de995141ac26b8c10f435.setContent(html_5268fac4a337b806ada94e11e77bd606);
+            
+        
+
+        circle_marker_937eec1744ac5df7b04ca673c6baaf6d.bindPopup(popup_e979262a843de995141ac26b8c10f435)
+        ;
+
+        
+    
+    
+            var circle_marker_8a3905b374caa6ea78b89e5941597f47 = L.circleMarker(
+                [21.17, 72.83],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_cdf088c40bd413068858649080320f92);
+        
+    
+        var popup_8bcbe99045ecb65ae21a251590b64e43 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2680fa479b2847c80c886f37e71559f8 = $(`<div id="html_2680fa479b2847c80c886f37e71559f8" style="width: 100.0%; height: 100.0%;">         <b>Surat</b><br>         Growth Score: 62.1<br>         Demand: 72<br>         Projects: 3         </div>`)[0];
+                popup_8bcbe99045ecb65ae21a251590b64e43.setContent(html_2680fa479b2847c80c886f37e71559f8);
+            
+        
+
+        circle_marker_8a3905b374caa6ea78b89e5941597f47.bindPopup(popup_8bcbe99045ecb65ae21a251590b64e43)
+        ;
+
+        
+    
+</script>
+</html>
